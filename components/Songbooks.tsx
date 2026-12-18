@@ -123,7 +123,7 @@ export default function Songbooks() {
             João Gilberto
           </RevealText>
         </div>
-        <p className="mt-3 max-w-[38ch] text-[0.95rem] md:mt-[0.8vw] md:ml-[2.6vw] md:text-[clamp(0.9rem,1.02vw,1.15rem)]">
+        <p className="mt-3 max-w-[38ch] text-[0.95rem] md:mt-[0.8vw] md:ml-[2.6vw] md:text-lg 2xl:text-[clamp(0.9rem,1.02vw,1.15rem)]">
           Três songbooks dedicados às interpretações e composições do mestre.
         </p>
 
@@ -161,7 +161,7 @@ export default function Songbooks() {
                 Vários Artistas Brasileiros
               </RevealText>
             </div>
-            <p className="mt-3 max-w-[30ch] text-[0.95rem] md:mt-[1vw] md:ml-[2.6vw] md:text-[clamp(0.9rem,1.02vw,1.15rem)]">
+            <p className="mt-3 max-w-[30ch] text-[0.95rem] md:mt-[1vw] md:ml-[2.6vw] md:text-lg 2xl:text-[clamp(0.9rem,1.02vw,1.15rem)]">
               Dois songbooks reunindo grandes nomes da Música Brasileira, com 60
               músicas da MPB cada.
             </p>

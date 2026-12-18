@@ -36,7 +36,7 @@ export default function Intro() {
         {/* foto de Chris */}
         <div
           id="sobre"
-          className="order-3 w-[84%] max-md:mt-[10vw] max-md:ml-[4vw] md:mt-26"
+          className="order-3 w-[88%] max-md:mt-[10vw] max-md:ml-[4vw] md:mt-26"
         >
           <Image
             src="/images/about.jpg"
@@ -65,19 +65,19 @@ export default function Intro() {
         <div className="order-4 px-[4vw] pt-[8vw] pb-[10vw] md:px-[3.5vw] md:pt-[7.4vw] md:pr-[3.5vw] md:pl-0 md:pb-[8vw]">
           <RevealText
             as="h2"
-            className="text-[1.6rem] font-light md:text-[clamp(3.4rem,1.9vw,3.2rem)]"
+            className="text-[2rem] font-light md:text-[clamp(3.4rem,1.9vw,3.2rem)]"
           >
-            Chris do Brasil
+            Sobre
           </RevealText>
 
-          <div className="mt-4 space-y-[1.6em] text-justify text-[1rem] font-light leading-[1.45] md:mt-[0.9vw] md:text-[clamp(1.6rem,1.02vw,1.15rem)] [&_strong]:font-bold">
+          <div className="mt-4 space-y-[1.6em] text-justify text-[1rem] font-light leading-[1.45] md:mt-[0.9vw] md:text-xl 2xl::text-[clamp(1.6rem,1.02vw,1.15rem)] [&_strong]:font-bold md:pr-16 2xl:pr-30">
             <p>
               Músico, cantor e pesquisador apaixonado pela música brasileira
-              desde 1982. Na França e em toda a Europa, levo a riqueza do nosso
-              violão aos palcos e ao YouTube, compartilhando transcrições do repertório brasileiro.
+              desde 1982. Na França e em toda a Europa, leva a riqueza do nosso
+              violão aos palcos e no YouTube, compartilha releituras do repertório brasileiro.
             </p>
             <p>
-              Além do meu canal no YouTube, reuni anos de pesquisa em{" "}
+              Além do canal no YouTube, reuniu anos de pesquisa em{" "}
               <strong>5 songbooks detalhados</strong>: três dedicados ao mestre{" "}
               <strong>João Gilberto</strong> e dois reunindo grandes nomes da{" "}
               <strong>Música Brasileira.</strong>
